@@ -1,0 +1,11 @@
+<div class="solucion" data-codigo="{{ include.codigo }}">
+  <button type="button" class="solucion-btn">Ver solución (pide el código a tu profesor)</button>
+  <div class="solucion-form" hidden>
+    <input type="text" class="solucion-input" placeholder="Código">
+    <button type="button" class="solucion-check">Comprobar</button>
+    <p class="solucion-error" hidden>Código incorrecto, pregunta a tu profesor.</p>
+  </div>
+  <div class="solucion-contenido" hidden>
+    {{ include.contenido | markdownify }}
+  </div>
+</div>

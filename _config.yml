@@ -1,0 +1,16 @@
+title: "Apuntes de Tecnología"
+description: "Material de clase organizado por asignatura y tema"
+url: "https://torretas.github.io"
+baseurl: "/apuntes"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins: []
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
