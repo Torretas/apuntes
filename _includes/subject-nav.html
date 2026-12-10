@@ -1,7 +1,7 @@
 {% assign subject = site.data.subjects | where: "id", include.subject_id | first %}
 <div class="topic-switcher">
   <p class="breadcrumb">
-    <a href="{{ "/" | relative_url }}">Inicio</a>{% if include.tema_id %} · <a href="{{ subject.url | relative_url }}">{{ subject.siglas }}</a>{% endif %}
+    <a class="btn-inicio" href="{{ "/" | relative_url }}"><svg class="icono-inicio" width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1 5.5L6.5 1l5.5 4.5V11a.5.5 0 01-.5.5H8.5V8h-4v3.5H1.5a.5.5 0 01-.5-.5V5.5z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>Inicio</a>{% if include.tema_id %} <span class="separador">·</span> <a href="{{ subject.url | relative_url }}">{{ subject.siglas }}</a>{% endif %}
   </p>
   <select class="topic-select" onchange="if (this.value) window.location.href = this.value;">
     <option value="">Temas de {{ subject.siglas }}…</option>
