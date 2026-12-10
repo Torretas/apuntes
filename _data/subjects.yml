@@ -1,11 +1,159 @@
 # Lista de asignaturas y temas. Para añadir un tema nuevo: añade su entrada
 # aquí y crea el archivo .md correspondiente dentro de la carpeta de la asignatura.
 # "disponible: true" lo muestra como enlace; "false" lo muestra como "próximamente".
+# "color_familia" agrupa visualmente asignaturas relacionadas (misma paleta):
+#   cyr (cálida), tic (fría), dig, cdpc.
+
+- id: cyr-1
+  nombre: "Cultura y Robótica"
+  siglas: "CYR"
+  curso: "1º ESO"
+  color_familia: cyr
+  descripcion: "Computación, robótica y programación — primer curso de la ESO."
+  url: /cyr-1/
+  temas:
+    - id: tema-00-alfabetizacion-digital
+      titulo: "0. Alfabetización digital"
+      disponible: false
+    - id: tema-01-computacion-robotica
+      titulo: "1. Computación y robótica en la sociedad"
+      disponible: false
+    - id: tema-02-introduccion-programacion
+      titulo: "2. Introducción a la programación"
+      disponible: false
+    - id: tema-03-computacion-fisica
+      titulo: "3. Fundamentos de la computación física"
+      disponible: false
+    - id: tema-04-datos-ia
+      titulo: "4. Datos masivos e IA"
+      disponible: false
+    - id: tema-05-diseno-web
+      titulo: "5. Diseño web"
+      disponible: false
+    - id: tema-06-seguridad-red
+      titulo: "6. Seguridad en la red"
+      disponible: false
+
+- id: cyr-2
+  nombre: "Cultura y Robótica"
+  siglas: "CYR"
+  curso: "2º ESO"
+  color_familia: cyr
+  descripcion: "Computación, robótica y programación — segundo curso de la ESO."
+  url: /cyr-2/
+  temas:
+    - id: tema-00-alfabetizacion-digital
+      titulo: "0. Alfabetización digital"
+      disponible: false
+    - id: tema-01-computacion-robotica
+      titulo: "1. Computación y robótica en la sociedad actual"
+      disponible: false
+    - id: tema-02-introduccion-programacion
+      titulo: "2. Introducción a la programación"
+      disponible: false
+    - id: tema-03-computacion-fisica
+      titulo: "3. Fundamentos de la computación física"
+      disponible: false
+    - id: tema-04-datos-ia
+      titulo: "4. Datos masivos e IA"
+      disponible: false
+    - id: tema-05-diseno-web
+      titulo: "5. Diseño web"
+      disponible: false
+    - id: tema-06-seguridad-red
+      titulo: "6. Seguridad en la red"
+      disponible: false
+
+- id: cyr-3
+  nombre: "Cultura y Robótica"
+  siglas: "CYR"
+  curso: "3º ESO"
+  color_familia: cyr
+  descripcion: "Computación, robótica y programación — tercer curso de la ESO."
+  url: /cyr-3/
+  temas:
+    - id: tema-01-computacion-robotica
+      titulo: "1. Computación y robótica en la sociedad"
+      disponible: false
+    - id: tema-02-introduccion-programacion
+      titulo: "2. Introducción a la programación"
+      disponible: false
+    - id: tema-03-computacion-fisica
+      titulo: "3. Fundamentos de la computación física"
+      disponible: false
+    - id: tema-04-datos-ia
+      titulo: "4. Datos masivos e IA"
+      disponible: false
+    - id: tema-05-diseno-web
+      titulo: "5. Diseño web"
+      disponible: false
+    - id: tema-06-seguridad-red
+      titulo: "6. Seguridad en la red"
+      disponible: false
+
+- id: dig
+  nombre: "Digitalización"
+  siglas: "DIG"
+  curso: "4º ESO"
+  color_familia: dig
+  descripcion: "Dispositivos, entorno digital de aprendizaje y ciudadanía digital."
+  url: /dig/
+  temas:
+    - id: tema-01-dispositivos-digitales
+      titulo: "1. Dispositivos digitales, sistemas operativos y de comunicación"
+      disponible: false
+    - id: tema-02-entorno-aprendizaje
+      titulo: "2. Digitalización del entorno personal de aprendizaje"
+      disponible: false
+    - id: tema-03-seguridad-bienestar
+      titulo: "3. Seguridad y bienestar digital"
+      disponible: false
+    - id: tema-04-ciudadania-digital
+      titulo: "4. Ciudadanía digital crítica"
+      disponible: false
+
+- id: cdpc
+  nombre: "Cultura Digital y Pensamiento Computacional"
+  siglas: "CDPC"
+  curso: "4º ESO"
+  color_familia: cdpc
+  descripcion: "Programación, ciencia de datos, inteligencia artificial y ciberseguridad."
+  url: /cdpc/
+  temas:
+    - id: tema-01-introduccion-programacion
+      titulo: "1. Introducción a la programación"
+      disponible: false
+    - id: tema-02-programacion-grafica
+      titulo: "2. Programación gráfica"
+      disponible: false
+    - id: tema-03-programacion-videojuegos
+      titulo: "3. Programación de videojuegos"
+      disponible: false
+    - id: tema-04-ciencia-datos
+      titulo: "4. Ciencia de datos"
+      disponible: false
+    - id: tema-05-principios-ia
+      titulo: "5. Principios básicos de inteligencia artificial"
+      disponible: false
+    - id: tema-06-inteligencia-artificial
+      titulo: "6. Inteligencia artificial"
+      disponible: false
+    - id: tema-07-fundamentos-ciberseguridad
+      titulo: "7. Fundamentos de ciberseguridad"
+      disponible: false
+    - id: tema-08-criptografia
+      titulo: "8. Criptografía"
+      disponible: false
+    - id: tema-09-hacking
+      titulo: "9. Hacking"
+      disponible: false
 
 - id: tic
   nombre: "Tecnologías de la Información y la Comunicación"
   siglas: "TIC"
   curso: "1º Bachillerato"
+  color_familia: tic
+  descripcion: "Arquitectura de ordenadores, software, internet y programación."
   url: /tic/
   temas:
     - id: tema-01-sociedad-informacion
@@ -41,4 +189,37 @@
       disponible: false
     - id: tema-11-fundamentos-programacion
       titulo: "Tema 11. Fundamentos de programación"
+      disponible: false
+
+- id: tic-2
+  nombre: "Tecnologías de la Información y la Comunicación II"
+  siglas: "TIC II"
+  curso: "2º Bachillerato"
+  color_familia: tic
+  descripcion: "Desarrollo de software, la web, trabajo colaborativo y ciberseguridad."
+  url: /tic-2/
+  temas:
+    - id: tema-01-programacion
+      titulo: "Tema 1. Programación"
+      disponible: false
+    - id: tema-02-ingenieria-software
+      titulo: "Tema 2. Ingeniería del software"
+      disponible: false
+    - id: tema-03-diseno-software
+      titulo: "Tema 3. Diseño de software"
+      disponible: false
+    - id: tema-04-industria-desarrollo
+      titulo: "Tema 4. La industria del desarrollo"
+      disponible: false
+    - id: tema-05-la-web
+      titulo: "Tema 5. La web"
+      disponible: false
+    - id: tema-06-trabajo-colaborativo
+      titulo: "Tema 6. Trabajo colaborativo"
+      disponible: false
+    - id: tema-07-ciberseguridad
+      titulo: "Tema 7. Ciberseguridad"
+      disponible: false
+    - id: tema-08-privacidad
+      titulo: "Tema 8. Privacidad y uso responsable"
       disponible: false

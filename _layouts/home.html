@@ -1,16 +1,19 @@
 ---
 layout: default
 ---
-<div class="page-wrap">
-  <main class="content" style="flex: 1 1 100%">
+<div class="page-wrap" style="max-width: 1040px">
+  <main class="content">
     <h1>{{ page.title }}</h1>
-    {{ content }}
+    <div class="home-intro">{{ content }}</div>
 
-    <ul class="home-subjects">
+    <ul class="home-grid">
       {% for s in site.data.subjects %}
-      <li>
-        <div class="curso">{{ s.curso }}</div>
-        <a href="{{ s.url | relative_url }}">{{ s.nombre }} ({{ s.siglas }})</a>
+      <li data-familia="{{ s.color_familia }}">
+        <a class="subject-card" href="{{ s.url | relative_url }}">
+          <span class="siglas">{{ s.siglas }}</span><span class="curso">{{ s.curso }}</span>
+          <h3>{{ s.nombre }}</h3>
+          <p>{{ s.descripcion }}</p>
+        </a>
       </li>
       {% endfor %}
     </ul>

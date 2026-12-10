@@ -1,15 +1,16 @@
 {% assign subject = site.data.subjects | where: "id", include.subject_id | first %}
-<nav class="subject-nav">
-  <h2>{{ subject.siglas }} · {{ subject.curso }}</h2>
-  <ol>
+<div class="topic-switcher">
+  <p class="breadcrumb">
+    <a href="{{ "/" | relative_url }}">Inicio</a>{% if include.tema_id %} · <a href="{{ subject.url | relative_url }}">{{ subject.siglas }}</a>{% endif %}
+  </p>
+  <select class="topic-select" onchange="if (this.value) window.location.href = this.value;">
+    <option value="">Temas de {{ subject.siglas }}…</option>
     {% for t in subject.temas %}
-    <li{% if t.id == include.tema_id %} class="current"{% endif %}>
-      {% if t.disponible %}
-        <a href="{{ t.url | relative_url }}">{{ t.titulo }}</a>
-      {% else %}
-        <span class="proximamente">{{ t.titulo }} <em>(próximamente)</em></span>
-      {% endif %}
-    </li>
+    {% if t.disponible %}
+    <option value="{{ t.url | relative_url }}"{% if t.id == include.tema_id %} selected{% endif %}>{{ t.titulo }}</option>
+    {% else %}
+    <option disabled>{{ t.titulo }} (próximamente)</option>
+    {% endif %}
     {% endfor %}
-  </ol>
-</nav>
+  </select>
+</div>
