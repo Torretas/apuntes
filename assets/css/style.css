@@ -171,12 +171,8 @@ main.content p {
   -webkit-hyphens: auto;
 }
 /* Sangría de primera línea (estilo académico/LaTeX) en los párrafos de cuerpo,
-   no en la intro de portada ni dentro de ejercicios o soluciones. */
+   siempre, no en la intro de portada ni dentro de ejercicios o soluciones. */
 main.content > p { text-indent: 1.5em; }
-main.content > h1 + p,
-main.content > h2 + p,
-main.content > h3 + p,
-main.content > p:first-of-type { text-indent: 0; }
 main.content ul, main.content ol { margin: 0 0 16px; padding-left: 1.4em; }
 
 /* Página principal: tarjetas de asignaturas */
