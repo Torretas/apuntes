@@ -1,4 +1,4 @@
-# Apuntes de Tecnología
+# Apuntes de Informática
 
 Sitio estático (Jekyll, servido por GitHub Pages) con los apuntes organizados por asignatura y tema.
 

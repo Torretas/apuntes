@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
 </head>
 {% assign subject = site.data.subjects | where: "id", page.subject_id | first %}
-<body{% if subject %} class="familia-{{ subject.color_familia }}"{% endif %}>
+<body{% if subject %} style="--accent: {{ subject.color_accent }}; --accent-bg: {{ subject.color_bg }};"{% endif %}>
   <header class="site-header">
     <a class="site-title" href="{{ "/" | relative_url }}">{{ site.title }}</a>
   </header>

@@ -1,14 +1,17 @@
 # Lista de asignaturas y temas. Para añadir un tema nuevo: añade su entrada
 # aquí y crea el archivo .md correspondiente dentro de la carpeta de la asignatura.
 # "disponible: true" lo muestra como enlace; "false" lo muestra como "próximamente".
-# "color_familia" agrupa visualmente asignaturas relacionadas (misma paleta):
-#   cyr (cálida), tic (fría), dig, cdpc.
+#
+# Cada asignatura tiene su propio color (accent/bg/border). Las de la misma
+# familia (CYR, TIC) comparten tonalidad pero con un matiz distinto por curso.
 
 - id: cyr-1
-  nombre: "Cultura y Robótica"
+  nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "1º ESO"
-  color_familia: cyr
+  color_accent: "#bf8a57"
+  color_bg: "#f8f1e6"
+  color_border: "#ecdec4"
   descripcion: "Computación, robótica y programación — primer curso de la ESO."
   url: /cyr-1/
   temas:
@@ -35,10 +38,12 @@
       disponible: false
 
 - id: cyr-2
-  nombre: "Cultura y Robótica"
+  nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "2º ESO"
-  color_familia: cyr
+  color_accent: "#a6703f"
+  color_bg: "#f6ece2"
+  color_border: "#e6d3bf"
   descripcion: "Computación, robótica y programación — segundo curso de la ESO."
   url: /cyr-2/
   temas:
@@ -65,10 +70,12 @@
       disponible: false
 
 - id: cyr-3
-  nombre: "Cultura y Robótica"
+  nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "3º ESO"
-  color_familia: cyr
+  color_accent: "#8c5a32"
+  color_bg: "#f2e6d6"
+  color_border: "#ddc4a4"
   descripcion: "Computación, robótica y programación — tercer curso de la ESO."
   url: /cyr-3/
   temas:
@@ -95,7 +102,9 @@
   nombre: "Digitalización"
   siglas: "DIG"
   curso: "4º ESO"
-  color_familia: dig
+  color_accent: "#6b7f5a"
+  color_bg: "#eef2e7"
+  color_border: "#dbe4cf"
   descripcion: "Dispositivos, entorno digital de aprendizaje y ciudadanía digital."
   url: /dig/
   temas:
@@ -112,47 +121,13 @@
       titulo: "4. Ciudadanía digital crítica"
       disponible: false
 
-- id: cdpc
-  nombre: "Cultura Digital y Pensamiento Computacional"
-  siglas: "CDPC"
-  curso: "4º ESO"
-  color_familia: cdpc
-  descripcion: "Programación, ciencia de datos, inteligencia artificial y ciberseguridad."
-  url: /cdpc/
-  temas:
-    - id: tema-01-introduccion-programacion
-      titulo: "1. Introducción a la programación"
-      disponible: false
-    - id: tema-02-programacion-grafica
-      titulo: "2. Programación gráfica"
-      disponible: false
-    - id: tema-03-programacion-videojuegos
-      titulo: "3. Programación de videojuegos"
-      disponible: false
-    - id: tema-04-ciencia-datos
-      titulo: "4. Ciencia de datos"
-      disponible: false
-    - id: tema-05-principios-ia
-      titulo: "5. Principios básicos de inteligencia artificial"
-      disponible: false
-    - id: tema-06-inteligencia-artificial
-      titulo: "6. Inteligencia artificial"
-      disponible: false
-    - id: tema-07-fundamentos-ciberseguridad
-      titulo: "7. Fundamentos de ciberseguridad"
-      disponible: false
-    - id: tema-08-criptografia
-      titulo: "8. Criptografía"
-      disponible: false
-    - id: tema-09-hacking
-      titulo: "9. Hacking"
-      disponible: false
-
 - id: tic
   nombre: "Tecnologías de la Información y la Comunicación"
   siglas: "TIC"
   curso: "1º Bachillerato"
-  color_familia: tic
+  color_accent: "#4f7585"
+  color_bg: "#e9f1f2"
+  color_border: "#cfe0e3"
   descripcion: "Arquitectura de ordenadores, software, internet y programación."
   url: /tic/
   temas:
@@ -191,11 +166,51 @@
       titulo: "Tema 11. Fundamentos de programación"
       disponible: false
 
+- id: cdpc
+  nombre: "Creación Digital y Pensamiento Computacional"
+  siglas: "CDPC"
+  curso: "1º Bachillerato"
+  color_accent: "#8a6a8a"
+  color_bg: "#f2eaf2"
+  color_border: "#e3d3e3"
+  descripcion: "Programación, ciencia de datos, inteligencia artificial y ciberseguridad."
+  url: /cdpc/
+  temas:
+    - id: tema-01-introduccion-programacion
+      titulo: "1. Introducción a la programación"
+      disponible: false
+    - id: tema-02-programacion-grafica
+      titulo: "2. Programación gráfica"
+      disponible: false
+    - id: tema-03-programacion-videojuegos
+      titulo: "3. Programación de videojuegos"
+      disponible: false
+    - id: tema-04-ciencia-datos
+      titulo: "4. Ciencia de datos"
+      disponible: false
+    - id: tema-05-principios-ia
+      titulo: "5. Principios básicos de inteligencia artificial"
+      disponible: false
+    - id: tema-06-inteligencia-artificial
+      titulo: "6. Inteligencia artificial"
+      disponible: false
+    - id: tema-07-fundamentos-ciberseguridad
+      titulo: "7. Fundamentos de ciberseguridad"
+      disponible: false
+    - id: tema-08-criptografia
+      titulo: "8. Criptografía"
+      disponible: false
+    - id: tema-09-hacking
+      titulo: "9. Hacking"
+      disponible: false
+
 - id: tic-2
   nombre: "Tecnologías de la Información y la Comunicación II"
   siglas: "TIC II"
   curso: "2º Bachillerato"
-  color_familia: tic
+  color_accent: "#5f6f93"
+  color_bg: "#ecedf4"
+  color_border: "#d7d9ea"
   descripcion: "Desarrollo de software, la web, trabajo colaborativo y ciberseguridad."
   url: /tic-2/
   temas:

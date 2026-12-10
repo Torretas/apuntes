@@ -37,23 +37,6 @@
   --line: #ddd9cf;
   --serif: "CMU Serif", Georgia, serif;
   --sans: -apple-system, system-ui, sans-serif;
-
-  /* Familias de color por grupo de asignaturas (tonos apagados, no vivos) */
-  --cyr-accent: #a6703f;
-  --cyr-bg: #f6ece2;
-  --cyr-border: #e6d3bf;
-
-  --tic-accent: #4f7585;
-  --tic-bg: #e9f1f2;
-  --tic-border: #cfe0e3;
-
-  --dig-accent: #6b7f5a;
-  --dig-bg: #eef2e7;
-  --dig-border: #dbe4cf;
-
-  --cdpc-accent: #8a6a8a;
-  --cdpc-bg: #f2eaf2;
-  --cdpc-border: #e3d3e3;
 }
 
 * { box-sizing: border-box; }
@@ -66,14 +49,6 @@ body {
   font-size: 17px;
   line-height: 1.65;
 }
-
-/* Cuando una página pertenece a una asignatura, su familia de color
-   sustituye al acento por defecto en toda la página (enlaces, tema
-   activo, cabecera del tema, etc.) */
-body.familia-cyr { --accent: var(--cyr-accent); --accent-bg: var(--cyr-bg); }
-body.familia-tic { --accent: var(--tic-accent); --accent-bg: var(--tic-bg); }
-body.familia-dig { --accent: var(--dig-accent); --accent-bg: var(--dig-bg); }
-body.familia-cdpc { --accent: var(--cdpc-accent); --accent-bg: var(--cdpc-bg); }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -188,11 +163,6 @@ main.content ul, main.content ol { margin: 0 0 16px; padding-left: 1.4em; }
   margin: 0;
   line-height: 1.5;
 }
-
-li[data-familia="cyr"] { --card-bg: var(--cyr-bg); --card-border: var(--cyr-border); --card-accent: var(--cyr-accent); }
-li[data-familia="tic"] { --card-bg: var(--tic-bg); --card-border: var(--tic-border); --card-accent: var(--tic-accent); }
-li[data-familia="dig"] { --card-bg: var(--dig-bg); --card-border: var(--dig-border); --card-accent: var(--dig-accent); }
-li[data-familia="cdpc"] { --card-bg: var(--cdpc-bg); --card-border: var(--cdpc-border); --card-accent: var(--cdpc-accent); }
 
 .ejercicio {
   border-left: 3px solid var(--accent);

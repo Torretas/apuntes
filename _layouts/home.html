@@ -8,7 +8,7 @@ layout: default
 
     <ul class="home-grid">
       {% for s in site.data.subjects %}
-      <li data-familia="{{ s.color_familia }}">
+      <li style="--card-bg: {{ s.color_bg }}; --card-border: {{ s.color_border }}; --card-accent: {{ s.color_accent }};">
         <a class="subject-card" href="{{ s.url | relative_url }}">
           <span class="siglas">{{ s.siglas }}</span><span class="curso">{{ s.curso }}</span>
           <h3>{{ s.nombre }}</h3>

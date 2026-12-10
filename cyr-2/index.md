@@ -1,6 +1,6 @@
 ---
 layout: asignatura
-title: "Cultura y Robótica (CYR) — 2º ESO"
+title: "Computación y Robótica (CYR) — 2º ESO"
 subject_id: cyr-2
 permalink: /cyr-2/
 ---
