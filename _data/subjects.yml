@@ -9,9 +9,9 @@
   nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "1º ESO"
-  color_accent: "#bf8a57"
-  color_bg: "#f8f1e6"
-  color_border: "#ecdec4"
+  color_accent: "#cf9a63"
+  color_bg: "#faf2e2"
+  color_border: "#edddc0"
   descripcion: "Computación, robótica y programación — primer curso de la ESO."
   url: /cyr-1/
   temas:
@@ -41,9 +41,9 @@
   nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "2º ESO"
-  color_accent: "#a6703f"
-  color_bg: "#f6ece2"
-  color_border: "#e6d3bf"
+  color_accent: "#a3672f"
+  color_bg: "#f5e6d2"
+  color_border: "#e3c9a0"
   descripcion: "Computación, robótica y programación — segundo curso de la ESO."
   url: /cyr-2/
   temas:
@@ -73,9 +73,9 @@
   nombre: "Computación y Robótica"
   siglas: "CYR"
   curso: "3º ESO"
-  color_accent: "#8c5a32"
-  color_bg: "#f2e6d6"
-  color_border: "#ddc4a4"
+  color_accent: "#7a4a22"
+  color_bg: "#efdcc3"
+  color_border: "#d4b687"
   descripcion: "Computación, robótica y programación — tercer curso de la ESO."
   url: /cyr-3/
   temas:
