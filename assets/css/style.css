@@ -81,9 +81,12 @@ a:hover { text-decoration: underline; }
 .site-author a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
 .page-wrap {
-  max-width: 760px;
+  max-width: 840px;
   margin: 0 auto;
   padding: 48px 24px 96px;
+}
+@media (max-width: 600px) {
+  .page-wrap { padding: 32px 18px 64px; }
 }
 
 .topic-switcher {
@@ -161,7 +164,19 @@ main.content h2 {
   font-size: 22px;
   margin: 40px 0 14px;
 }
-main.content p { margin: 0 0 16px; }
+main.content p {
+  margin: 0 0 10px;
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+/* Sangría de primera línea (estilo académico/LaTeX) en los párrafos de cuerpo,
+   no en la intro de portada ni dentro de ejercicios o soluciones. */
+main.content > p { text-indent: 1.5em; }
+main.content > h1 + p,
+main.content > h2 + p,
+main.content > h3 + p,
+main.content > p:first-of-type { text-indent: 0; }
 main.content ul, main.content ol { margin: 0 0 16px; padding-left: 1.4em; }
 
 /* Página principal: tarjetas de asignaturas */
@@ -254,6 +269,22 @@ main.content ul, main.content ol { margin: 0 0 16px; padding-left: 1.4em; }
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 4px;
+}
+
+/* Referencias bibliográficas (APA): aquí sí va la sangría francesa real
+   (primera línea sin sangrar, el resto de líneas sangradas). */
+.referencias {
+  margin-top: 44px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.referencias h2 { margin-top: 0; }
+main.content p.ref-entry {
+  text-align: left;
+  text-indent: -2em;
+  padding-left: 2em;
+  margin: 0 0 14px;
+  font-size: 15.5px;
 }
 
 .site-footer {
