@@ -175,6 +175,41 @@ main.content p {
 main.content > p { text-indent: 1.5em; }
 main.content ul, main.content ol { margin: 0 0 16px; padding-left: 1.4em; }
 
+/* Página principal: franja decorativa en la esquina superior derecha */
+.inicio-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 120px;
+  margin: 0 0 20px;
+  display: flex;
+  align-items: center;
+}
+.inicio-hero h1 { position: relative; z-index: 1; margin: 0; }
+@media (min-width: 481px) {
+  .inicio-hero h1 { max-width: 52%; }
+}
+.hero-decor {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 300px;
+  max-width: 45%;
+  height: 120px;
+  pointer-events: none;
+  z-index: 0;
+}
+.hero-decor span {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(225deg, #c23a2c 0%, var(--ink) 100%);
+}
+.hero-decor span:nth-child(1) { clip-path: polygon(45% 0, 100% 0, 100% 100%); opacity: .35; }
+.hero-decor span:nth-child(2) { clip-path: polygon(62% 0, 100% 0, 100% 68%); opacity: .65; }
+.hero-decor span:nth-child(3) { clip-path: polygon(78% 0, 100% 0, 100% 42%); opacity: 1; }
+@media (max-width: 480px) {
+  .hero-decor { display: none; }
+}
+
 /* Página principal: tarjetas de asignaturas */
 .home-intro { margin: 0 0 32px; }
 .home-grid {
